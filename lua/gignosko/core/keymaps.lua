@@ -27,6 +27,7 @@ keymap.set("n", "<leader>tf", "<cmd>tabnew %<CR>", { desc = "Open current buffer
 keymap.set("v", "<", "<gv", opts)
 keymap.set("v", ">", ">gv", opts)
 
+keymap.set("n", "<leader><tab>", ":b#<cr>", { desc = "Switch to previous buffer" })
 
 local telescope_ignore_patterns = {
   "[^a-z]test[^a-z]"

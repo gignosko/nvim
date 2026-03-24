@@ -1,9 +1,10 @@
 return {
   "obsidian-nvim/obsidian.nvim",
   version = "*", -- use latest release, remove to use latest commit
-  ft = "markdown",
+  -- ft = "markdown",
   ---@module 'obsidian'
   ---@type obsidian.config
+  cmd = { 'Obsidian' },
   opts = {
     legacy_commands = false, -- this will be removed in the next major release
     note_id_func = ( function(title)
@@ -11,8 +12,8 @@ return {
     end),
     workspaces = {
       {
-        name = "personal",
-        path = "~/OneDrive - CoverMyMeds/Documents/obsidian/cmm/knowledge_base/",
+        name = "main",
+        path = "~/vaults/wiki/",
       },
       -- {
       --   name = "work",
@@ -43,5 +44,6 @@ return {
     { "<leader>zs", "<cmd>Obsidian search <CR>", desc = "Obsidian search notes" },
     { "<leader>zt", "<cmd>Obsidian tags <CR>", desc = "Obsidian search tags" },
     { "<leader>zc", "<cmd>Obsidian toggle_checkbox <CR>", desc = "Obsidian toggle checkbox" },
+    { "<leader>zq", "<cmd>Obsidian quick_switch <CR>", desc = "Obsidian quick sqitch notes" },
   }
 }
