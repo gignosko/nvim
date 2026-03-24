@@ -9,4 +9,15 @@ return {
     'Pipfile',
     '.git',
   },
+  settings = {
+    pylsp = {
+      plugins = {
+        pyflakes = {
+          enabled = true,
+          maxLineLength = 100,
+          ignore = {"E501"},
+        },
+      },
+    },
+  },
 }

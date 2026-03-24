@@ -14,7 +14,14 @@ if not (vim.uv or vim.loop).fs_stat(lazypath) then
 end
 vim.opt.rtp:prepend(lazypath)
 
-require("lazy").setup({ { import = "gignosko.plugins" }, { import = "gignosko.plugins.lsp" } }, {
+require("lazy").setup({
+  spec = {
+    { import = "gignosko.plugins" },
+    { import = "gignosko.plugins.lsp" },
+    { 'nvim-mini/mini.nvim', version = '*' },
+  }
+},
+{
   checker = {
     enabled = true,
     notify = false,
